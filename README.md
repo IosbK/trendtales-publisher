@@ -17,7 +17,7 @@ A separate, manual, approval-gated publisher for the **existing** TrendTales vid
    - `INSTAGRAM_ACCESS_TOKEN` — a valid Meta/Instagram publishing access token.
    - `INSTAGRAM_USER_ID` — the Instagram Professional account ID for @trendtales.tv.
 3. The Instagram account must be a Creator or Business account and the Meta app/token must have the required content-publishing permissions. The video URL must be publicly reachable by Meta.
-4. Open **Actions → Publish Existing TrendTales Video → Run workflow**. Keep `confirm_publication` as `no` for a non-publishing preflight. Select `yes` only when you intend to publish publicly.
+4. Open **Actions → Publish Existing TrendTales Video → Run workflow**. The default `no` skips the publishing job. Select `yes` only when you intend to publish publicly; selecting yes starts the actual upload and publication.
 
 The workflow is manual only. There is no schedule and no video generation.
 
